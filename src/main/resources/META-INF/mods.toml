@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="slaykingstatue"
+version="1.0.0"
+displayName="Slay King 2026 Statue"
+description='''
+Adds a giant 3-block-tall Slay King 2026 statue with black and white wings and an engraved pedestal!
+'''
+
+[[dependencies.slaykingstatue]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.slaykingstatue]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
